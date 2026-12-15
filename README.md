@@ -124,4 +124,5 @@ Open any notebook in Google Colab with the badges above. Notebook 01 downloads t
 - Jewson, S. and Brix, A. (2005). *Weather Derivative Valuation: The Meteorological, Statistical, Financial and Mathematical Foundations*. Cambridge University Press.
 
 ---
-*Author: Stefano — project built in Python (pandas, statsmodels, NumPy) on Google Colab.*
+*Author: Stefano Benedetto  — project built in Python (pandas, statsmodels, NumPy) on Google Colab.*
+Linkedin: www.linkedin.com/in/stefano-benedetto-a415613a7
